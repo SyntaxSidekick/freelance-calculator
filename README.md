@@ -1,3 +1,5 @@
+#  THIS PROJECT IS UNDER DEVELOPMENT - Looking for contributors!
+
 # 💼 Freelance Calculator
 
 A comprehensive, modern React-based freelance project calculator built with TypeScript, Vite, and Material Design 3. Perfect for freelancers, consultants, and agencies to create professional quotes with client information, project scopes, and detailed service breakdowns.
