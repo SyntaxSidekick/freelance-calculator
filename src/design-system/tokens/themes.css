@@ -1,0 +1,66 @@
+/* Theme Variants */
+
+/* Light Theme (Default) */
+[data-theme="light"] {
+  --color-bg-primary: var(--color-neutral-0);
+  --color-bg-secondary: var(--color-neutral-50);
+  --color-bg-tertiary: var(--color-neutral-100);
+  
+  --color-text-primary: var(--color-neutral-900);
+  --color-text-secondary: var(--color-neutral-600);
+  --color-text-tertiary: var(--color-neutral-500);
+  --color-text-inverse: var(--color-neutral-0);
+  
+  --color-border-primary: var(--color-neutral-200);
+  --color-border-secondary: var(--color-neutral-300);
+  
+  --color-surface-primary: var(--color-neutral-0);
+  --color-surface-secondary: var(--color-neutral-50);
+  --color-surface-raised: var(--color-neutral-0);
+  
+  --shadow-elevation-1: var(--shadow-sm);
+  --shadow-elevation-2: var(--shadow-base);
+  --shadow-elevation-3: var(--shadow-md);
+}
+
+/* Dark Theme */
+[data-theme="dark"] {
+  --color-bg-primary: var(--color-neutral-900);
+  --color-bg-secondary: var(--color-neutral-800);
+  --color-bg-tertiary: var(--color-neutral-700);
+  
+  --color-text-primary: var(--color-neutral-0);
+  --color-text-secondary: var(--color-neutral-300);
+  --color-text-tertiary: var(--color-neutral-400);
+  --color-text-inverse: var(--color-neutral-900);
+  
+  --color-border-primary: var(--color-neutral-700);
+  --color-border-secondary: var(--color-neutral-600);
+  
+  --color-surface-primary: var(--color-neutral-800);
+  --color-surface-secondary: var(--color-neutral-700);
+  --color-surface-raised: var(--color-neutral-750);
+  
+  --shadow-elevation-1: 0 1px 3px 0 rgb(0 0 0 / 0.3);
+  --shadow-elevation-2: 0 4px 6px -1px rgb(0 0 0 / 0.4);
+  --shadow-elevation-3: 0 10px 15px -3px rgb(0 0 0 / 0.5);
+}
+
+/* High Contrast Theme */
+[data-theme="high-contrast"] {
+  --color-bg-primary: #000000;
+  --color-bg-secondary: #1a1a1a;
+  --color-bg-tertiary: #333333;
+  
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #cccccc;
+  --color-text-tertiary: #999999;
+  --color-text-inverse: #000000;
+  
+  --color-border-primary: #666666;
+  --color-border-secondary: #888888;
+  
+  --color-surface-primary: #000000;
+  --color-surface-secondary: #1a1a1a;
+  --color-surface-raised: #333333;
+}

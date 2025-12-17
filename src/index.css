@@ -1,0 +1,89 @@
+/* ===============================
+   MATERIAL 3 THEME TOKENS
+   =============================== */
+
+:root {
+  --md-sys-color-background: #f4f4f7;
+  --md-sys-color-surface: #ffffff;
+  --md-sys-color-surface-variant: #f1f2f5;
+  --md-sys-color-outline: #d3d6dd;
+  --md-sys-color-outline-variant: #e2e4eb;
+
+  --md-sys-color-on-surface: #151821;
+  --md-sys-color-on-surface-variant: #5f6470;
+  --md-sys-color-muted: #7a808c;
+
+  --md-sys-color-primary: #2563eb;
+  --md-sys-color-on-primary: #ffffff;
+  --md-sys-color-primary-container: #e0ecff;
+  --md-sys-color-on-primary-container: #0b2a6f;
+
+  --md-sys-color-secondary: #22c55e;
+  --md-sys-color-on-secondary: #022c22;
+  --md-sys-color-secondary-container: #d1fae5;
+  --md-sys-color-on-secondary-container: #064e3b;
+
+  --md-sys-elevation-1: 0 10px 30px rgba(15, 23, 42, 0.1);
+  --md-sys-elevation-2: 0 18px 40px rgba(15, 23, 42, 0.16);
+
+  --md-sys-shape-medium: 14px;
+  --md-sys-shape-large: 18px;
+
+  --md-sys-motion-standard: cubic-bezier(0.2, 0, 0, 1);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root[data-theme="dark"] {
+  --md-sys-color-background: #05070b;
+  --md-sys-color-surface: #12141b;
+  --md-sys-color-surface-variant: #191c24;
+  --md-sys-color-outline: #3f4451;
+  --md-sys-color-outline-variant: #262a36;
+
+  --md-sys-color-on-surface: #f3f4f6;
+  --md-sys-color-on-surface-variant: #a0a4b0;
+  --md-sys-color-muted: #8c909c;
+
+  --md-sys-color-primary: #60a5fa;
+  --md-sys-color-on-primary: #051423;
+  --md-sys-color-primary-container: #111827;
+  --md-sys-color-on-primary-container: #e5efff;
+
+  --md-sys-color-secondary: #34d399;
+  --md-sys-color-on-secondary: #022c22;
+  --md-sys-color-secondary-container: #064e3b;
+  --md-sys-color-on-secondary-container: #a7f3d0;
+}
+
+/* ===============================
+   BASE
+   =============================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
+    "Segoe UI", sans-serif;
+  background: var(--md-sys-color-background);
+  color: var(--md-sys-color-on-surface);
+  transition: background 0.2s var(--md-sys-motion-standard),
+    color 0.2s var(--md-sys-motion-standard);
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+}
